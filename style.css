@@ -1,0 +1,25 @@
+#countlabel{
+    font-size: 10%;
+    font-family: 'Times New Roman';
+    text-align: center;
+    display: block;
+}
+#buttons{
+    text-align: center;
+}
+button{
+    font-size: 1.5em;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: deeppink;
+    cursor:pointer;
+    text-align: center;
+}
+button:hover{
+    background-color: rgba(126, 243, 10, 0.845);
+}
+h1,h2{
+   font-size: 250%;
+    font-family: 'Times New Roman';
+}
